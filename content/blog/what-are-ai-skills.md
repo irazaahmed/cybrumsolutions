@@ -1,5 +1,7 @@
 ---
 title: "AI Skills: The Reusable Files That Make AI Do a Job Right, Every Time"
+seoTitle: "What Are AI Skills? Reusable Files That Do the Job"
+description: "An AI skill is a small reusable file that teaches an AI to do one job the same way every time. What skills are, why they beat prompts, and free downloads."
 date: "2026-07-09"
 excerpt: "An AI skill is a small, reusable file that teaches an AI to do one job well, the same way every time. Here is what they are, why they beat re-typing prompts, and where to download a set you can use today."
 tags: ["AI Skills", "AI Agents", "Automation"]

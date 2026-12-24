@@ -1,5 +1,7 @@
 ---
 title: "Stop Fighting VLOOKUP: Get Any Excel Formula by Describing It in Plain Words"
+seoTitle: "Get Any Excel Formula by Describing It in Plain Words"
+description: "Describe what you want your spreadsheet to do and get the exact Excel or Google Sheets formula with a plain explanation. No more fighting VLOOKUP."
 date: "2026-07-12"
 excerpt: "You know exactly what you want the spreadsheet to do. You just do not know which formula does it. Here is how to get the exact Excel or Google Sheets formula, with a plain explanation, by simply describing the task."
 tags: ["Excel", "Google Sheets", "Productivity", "AI Skills"]

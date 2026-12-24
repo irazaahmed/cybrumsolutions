@@ -1,5 +1,7 @@
 ---
 title: "Custom AI Chatbots vs Generic Wrappers: What Actually Works"
+seoTitle: "Custom AI Chatbots vs Generic Wrappers: What Works"
+description: "Most business chatbots fail because they are thin wrappers with no knowledge, memory, or tools. What separates an assistant that helps from one that frustrates."
 date: "2026-06-06"
 excerpt: "Most business chatbots fail for the same reason: they are thin wrappers around a model with no real knowledge, no memory, and no tools. Here is what separates an assistant that helps from one that frustrates."
 tags: ["Chatbots", "AI Assistants", "Customer Experience"]

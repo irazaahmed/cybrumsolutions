@@ -42,12 +42,12 @@ const chapter = chapters.find((c) => c.slug === "just-delegate-it")!;
 const prevChapter = getPrevLiveChapter("just-delegate-it");
 const nextChapter = getNextLiveChapter("just-delegate-it");
 
-const pageTitle = `${chapter.title} — Anthropic Exam Prep`;
+const pageTitle = `${chapter.title} | Anthropic Exam Prep`;
 const pageDescription =
-  "Delegation Loop, Delegation Brief, aur verify karne ka 4-step tareeqa — AI ko sawal poochna chhod kar seedha job dene ka poora habit, Agent Factory book se liya gaya Roman Urdu revision guide, self-test quiz ke saath.";
+  "Delegation Loop, Delegation Brief aur verify karne ka 4-step tareeqa: AI ko seedha job dena seekhein. Agent Factory ka Roman Urdu revision guide.";
 
 export const metadata: Metadata = {
-  title: pageTitle,
+  title: { absolute: pageTitle },
   description: pageDescription,
   alternates: { canonical: "/anthropic-exam-prep/just-delegate-it" },
   openGraph: {

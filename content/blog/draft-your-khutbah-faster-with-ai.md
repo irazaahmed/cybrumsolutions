@@ -1,5 +1,7 @@
 ---
 title: "Draft Your Next Khutbah Faster: An AI Assistant Built to Never Quote Scripture From Memory"
+seoTitle: "Draft Your Khutbah Faster With a Safe AI Assistant"
+description: "An AI skill that builds the structure and wording of a khutbah for you, and is engineered to never quote Quran or Hadith from memory. Free to download."
 date: "2026-07-14"
 excerpt: "Every imam and da'wah speaker knows the Thursday-night scramble: a topic, an audience, and a blank page. Here is an AI skill that builds the structure and the wording for you, and is engineered to never write a Quran ayah or a Hadith from memory."
 tags: ["Islamic Scholarship", "Khutbah", "Da'wah", "AI Skills"]

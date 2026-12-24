@@ -1,5 +1,7 @@
 ---
 title: "Your Distribution Business Runs on Two Ledgers. A Register Book Can Only Hold One."
+seoTitle: "Order Management System for Wholesale Distributors"
+description: "Wholesalers buy and sell on credit, so two money trails must stay correct at once. Why register books break, and what an order management system fixes."
 date: "2026-07-04"
 excerpt: "A wholesaler buys on credit from factories and sells on credit to shops, which means two separate money trails have to stay correct at the same time. Here is why register books and phone-call reminders quietly break that balance, and how a real Order Management System keeps stock, payables, and receivables in sync automatically."
 tags: ["Order Management System", "Distribution Software", "Wholesale Business", "Inventory Management", "Cybrum Solutions"]

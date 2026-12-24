@@ -1,5 +1,7 @@
 ---
 title: "Ten Years Ago You Needed a Printed CV. Today You Need a Link."
+seoTitle: "Your CV Is Now a Link: Why a Digital Portfolio Wins"
+description: "One link now replaces a folder of documents: bio, experience, education, and certificates on one screen. Why a digital portfolio matters and how to get one."
 date: "2026-06-15"
 excerpt: "The paper CV had its era. Now one link replaces a folder full of documents: your bio, experience, education, certificates, all on a screen. If you do not have that link yet, here is why it matters and how to get it."
 tags: ["Digital Portfolio", "Online CV", "Personal Branding", "Web Development", "Pakistan"]

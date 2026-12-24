@@ -9,7 +9,7 @@ import { chapters } from "./_lib/chapters";
 
 const pageTitle = "Anthropic Exam Prep: Agent Factory Study Notes";
 const pageDescription =
-  "Anthropic ke exam ki tayari ke liye Agent Factory book ka detailed Roman Urdu revision guide, chapter-wise: har chapter ka apna Core Idea, easy explanation, recap tables aur self-test quiz, bina kisi heading ya terminology miss kiye.";
+  "Anthropic exam ki tayari ke liye Agent Factory book ka chapter-wise Roman Urdu revision guide: Core Idea, aasan explanation, recap tables aur self-test quiz.";
 
 export const metadata: Metadata = {
   title: pageTitle,

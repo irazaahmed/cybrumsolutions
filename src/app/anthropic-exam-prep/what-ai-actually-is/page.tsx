@@ -44,12 +44,12 @@ const chapter = chapters.find((c) => c.slug === "what-ai-actually-is")!;
 const prevChapter = getPrevLiveChapter("what-ai-actually-is");
 const nextChapter = getNextLiveChapter("what-ai-actually-is");
 
-const pageTitle = `${chapter.title} — Anthropic Exam Prep`;
+const pageTitle = `${chapter.title} | Anthropic Exam Prep`;
 const pageDescription =
   "9 Ideas, No Math, No Code — AI actually kaise kaam karta hai, is par Agent Factory book se liya gaya Roman Urdu revision guide, self-test quiz ke saath.";
 
 export const metadata: Metadata = {
-  title: pageTitle,
+  title: { absolute: pageTitle },
   description: pageDescription,
   alternates: { canonical: "/anthropic-exam-prep/what-ai-actually-is" },
   openGraph: {

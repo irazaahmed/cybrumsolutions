@@ -1,5 +1,7 @@
 ---
 title: "A Website Alone Is Half the Job. Here's Why We Build It With a Chatbot Attached."
+seoTitle: "Why We Build Every Website With an AI Chatbot"
+description: "A website gets people to look, but it cannot answer at 11 PM or book the appointment. Why every website we build comes with an AI chatbot attached."
 date: "2026-08-25"
 excerpt: "A fast, modern website gets people to look. It does not answer their question at 11 PM, capture their contact, or book the appointment while they are still interested. Here is why every website we build at Cybrum is designed to work with an AI assistant from day one — not bolted on as an afterthought."
 tags: ["Web Development", "CS Chatbot", "Chatbots", "Lead Generation", "Pakistan"]

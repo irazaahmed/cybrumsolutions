@@ -1,5 +1,7 @@
 ---
 title: "How Much Does a Custom AI Chatbot Cost in Pakistan? (2026)"
+seoTitle: "Custom AI Chatbot Cost in Pakistan (2026 Prices)"
+description: "What a WhatsApp or website AI chatbot really costs in Pakistan, what pushes the price up or down, and how to spot a real build from an expensive wrapper."
 date: "2026-07-07"
 excerpt: "A straight answer on custom chatbot pricing in Pakistan: what a WhatsApp or website assistant really costs, what drives the price up or down, and how to tell a genuine build from an expensive wrapper."
 tags: ["Chatbots", "Pricing", "Pakistan", "WhatsApp"]

@@ -1,5 +1,7 @@
 ---
 title: "AI Agents Now Succeed 66% of the Time. So Why Do 9 Out of 10 Projects Never Go Live?"
+seoTitle: "AI Agents Hit 66% Success. Why Most Never Go Live"
+description: "Stanford's 2026 AI Index shows agents jumped from 12% to 66% task success, yet most agent projects never reach production. What that gap means for you."
 date: "2026-06-16"
 excerpt: "Stanford's 2026 AI Index reports that AI agents jumped from 12% to 66% task success in one year. The same report shows most agent projects never reach production. Here is what that gap actually means for your business."
 tags: ["AI Agents", "Business Automation", "AI Index 2026", "Stanford AI Index", "Production AI"]

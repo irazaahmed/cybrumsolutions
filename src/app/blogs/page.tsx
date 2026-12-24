@@ -9,9 +9,9 @@ import { JsonLd } from "@/components/JsonLd";
 import { ScrollToTop } from "@/components/visuals/ScrollToTop";
 
 const baseUrl = site.url;
-const title = "Insights: AI Agents, Automation & Chatbots";
+const title = "Blog: AI Agents, SEO & Automation Guides";
 const description =
-  "Practical breakdowns from Cybrum Solutions on building AI agents, business automation, custom chatbots, and systems that actually run in production.";
+  "Practical guides from Cybrum Solutions on AI agents, SEO and Local SEO, business automation, and chatbots that actually run in production. English and Urdu.";
 
 export const metadata: Metadata = {
   title,

@@ -1,5 +1,7 @@
 ---
 title: "A Client Rejected My Work in 4 Minutes. What I Did Next Kept the Relationship for 3 Years."
+seoTitle: "A Client Rejected My Work in 4 Minutes. Then This"
+description: "A client rejected my work four minutes after I sent it. The reply I almost sent, the one I sent instead, and why it kept the relationship for three years."
 date: "2026-06-29"
 excerpt: "No feedback. No let me think about it. Just a flat this isn't what I wanted, four minutes after I sent the work. My first instinct was to defend myself, and I had good reasons. Then I deleted the paragraph and replied with one line instead. That one line is the difference between a client who disappears and a client who sends you six referrals. Here is what most freelancers get wrong about a revision request, and why calm is a skill you can actually build."
 tags: ["Client Management", "Freelancing", "Revisions", "Composure", "Cybrum Solutions"]

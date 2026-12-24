@@ -1,5 +1,7 @@
 ---
 title: "AI Agents for Business: What They Are and Where They Actually Help"
+seoTitle: "AI Agents for Business: Where They Actually Help"
+description: "AI agents take a goal, make decisions, use tools, and finish real work. Where they genuinely help a business, where they do not, and how to start."
 date: "2026-06-09"
 excerpt: "AI agents are not chatbots with a new name. They are systems that take a goal, make decisions, use tools, and complete real work. Here is where they genuinely help a business and where they do not."
 tags: ["AI Agents", "Automation", "Business"]

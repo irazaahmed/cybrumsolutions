@@ -14,9 +14,9 @@ import { about, founderProfile, stats, visionMission, whyCybrum } from "@/lib/co
 import { site, contact } from "@/lib/site";
 
 const baseUrl = site.url;
-const title = "About Cybrum Solutions: AI-Native Company & Founder";
+const title = "About Cybrum Solutions and Founder Ahmed Raza";
 const description =
-  "Cybrum Solutions is an AI-native company in Karachi, Pakistan, founded by Ahmed Raza. One founder directing an agentic AI workforce, delivering automation, AI agents, and web systems end to end.";
+  "Cybrum Solutions is an agentic AI and SEO company in Karachi, founded by Ahmed Raza: one founder directing an AI workforce for AI agents, SEO, and web systems.";
 
 export const metadata: Metadata = {
   title,

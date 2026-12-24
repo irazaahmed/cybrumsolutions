@@ -43,12 +43,12 @@ const chapter = chapters.find((c) => c.slug === "skills-connectors")!;
 const prevChapter = getPrevLiveChapter("skills-connectors");
 const nextChapter = getNextLiveChapter("skills-connectors");
 
-const pageTitle = `${chapter.title} — Anthropic Exam Prep`;
+const pageTitle = `${chapter.title} | Anthropic Exam Prep`;
 const pageDescription =
-  "Skills aur Connectors kaise kaam karte hain, apna skill kaise banayein, aur inhe safely use kaise karein, Agent Factory book se liya gaya Roman Urdu revision guide, self-test quiz ke saath.";
+  "Skills aur Connectors kaise kaam karte hain, apna skill kaise banayein aur safely use karein: Agent Factory ka Roman Urdu revision guide, quiz ke saath.";
 
 export const metadata: Metadata = {
-  title: pageTitle,
+  title: { absolute: pageTitle },
   description: pageDescription,
   alternates: { canonical: "/anthropic-exam-prep/skills-connectors" },
   openGraph: {

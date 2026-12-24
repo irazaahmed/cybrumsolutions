@@ -1,5 +1,7 @@
 ---
 title: "AI Automation for Karachi Businesses: A Practical 2026 Guide"
+seoTitle: "AI Automation for Karachi Businesses: 2026 Guide"
+description: "Which tasks Karachi businesses should automate first, what AI automation really costs in rupees, the mistakes that waste money, and how to start small."
 date: "2026-07-08"
 excerpt: "A no-hype guide for Karachi business owners: which tasks to automate first, what it actually costs in rupees, the mistakes that waste money, and how to start without betting the whole business on it."
 tags: ["AI Automation", "Karachi", "Pakistan", "Guide"]

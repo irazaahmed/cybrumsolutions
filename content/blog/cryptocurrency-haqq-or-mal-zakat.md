@@ -1,5 +1,7 @@
 ---
 title: "Haqq or Māl? The Real Status of Cryptocurrency Under Shariah (And What It Means for Your Zakat)"
+seoTitle: "Cryptocurrency in Shariah: Haqq or Mal, and Zakat"
+description: "Is Bitcoin mal, a right, or nothing in Shariah? That classification decides zakat. The comparative fiqh view, from Darul Ifta Saylani to Darul Uloom Karachi."
 date: "2026-07-16"
 excerpt: "Is Bitcoin māl, a right, or nothing at all in the eyes of Shariah? That single classification decides whether zakat is owed on it. Here is the full comparative fiqhi picture, from Darul Ifta Saylani to Darul Uloom Karachi."
 tags: ["Islamic Finance", "Zakat", "Cryptocurrency", "Fiqh"]

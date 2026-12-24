@@ -1,5 +1,7 @@
 ---
 title: "Your Website Chatbot Shouldn't Just Answer Questions. It Should Capture the Lead."
+seoTitle: "Website Chatbot Lead Capture: Turn Chats Into Leads"
+description: "A chatbot that only answers questions is half a product. How CS Chatbot turns website and WhatsApp conversations into captured leads and bookings."
 date: "2026-07-31"
 excerpt: "A chatbot that only answers questions is half a product. Here is how CS Chatbot turns a conversation into a captured lead, a booked appointment, or a question you now know you need to answer — on your website or your own WhatsApp number — without a contact form anyone actually has to fill."
 tags: ["CS Chatbot", "Chatbots", "Lead Generation", "Website Tools", "Pakistan"]

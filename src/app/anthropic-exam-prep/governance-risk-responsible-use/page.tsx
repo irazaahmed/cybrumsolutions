@@ -41,12 +41,12 @@ const chapter = chapters.find((c) => c.slug === "governance-risk-responsible-use
 const prevChapter = getPrevLiveChapter("governance-risk-responsible-use");
 const nextChapter = getNextLiveChapter("governance-risk-responsible-use");
 
-const pageTitle = `${chapter.title} — Anthropic Exam Prep`;
+const pageTitle = `${chapter.title} | Anthropic Exam Prep`;
 const pageDescription =
-  "4 sawal (Case, Data, Capability, People) se AI ka kaam safe rakhna, defined gate kaise likhen, data tiers, Skills ka trust check, aur incident hone par kya karein, Agent Factory book se liya gaya Roman Urdu revision guide, self-test quiz ke saath.";
+  "Case, Data, Capability, People ke 4 sawal, defined gates, data tiers, Skills trust check aur incident response: Agent Factory ka Roman Urdu guide.";
 
 export const metadata: Metadata = {
-  title: pageTitle,
+  title: { absolute: pageTitle },
   description: pageDescription,
   alternates: { canonical: "/anthropic-exam-prep/governance-risk-responsible-use" },
   openGraph: {

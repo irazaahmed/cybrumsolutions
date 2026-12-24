@@ -1,5 +1,7 @@
 ---
 title: "60 Days, Zero Excuses: What a Daily Streak Actually Built at Cybrum"
+seoTitle: "60 Days, Zero Excuses: What a Daily Build Streak Made"
+description: "Two months of building every single day at Cybrum Solutions, with no skipped days. What the streak actually shipped, and what it taught about execution."
 date: "2026-08-14"
 excerpt: "Today marks a full 2 months of showing up and building, every single day, no skipped days and no catching up tomorrow. Not a vlogging challenge, not a food challenge, just execution. Here is what 60 days of zero excuses actually produced: a company website finally live the way I envisioned it, a real AI product shipped, and real clients on real systems."
 tags: ["Founder Update", "Cybrum Solutions", "Consistency", "Company News"]

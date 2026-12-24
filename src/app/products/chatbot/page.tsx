@@ -17,9 +17,9 @@ const APP_URL = "https://chatbot.cybrumsolutions.dev";
 
 export const metadata: Metadata = {
   // The root layout's title template appends " · Cybrum Solutions".
-  title: "CS Chatbot: AI Chatbot for Your Website and WhatsApp",
+  title: "CS Chatbot: AI Chatbot for Website & WhatsApp",
   description:
-    "CS Chatbot is an AI chatbot for your website and your own WhatsApp number — two equal channels — that answers only from your own content, cites its sources, and captures leads in English, Urdu, or Roman Urdu. PKR pricing, live in minutes. Try it free on your own site first.",
+    "AI chatbot for your website and WhatsApp that answers only from your own content, cites sources, and captures leads in English, Urdu, or Roman Urdu. Try it free.",
   keywords: [
     "CS Chatbot",
     "AI chatbot for website",

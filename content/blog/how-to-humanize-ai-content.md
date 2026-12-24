@@ -1,5 +1,7 @@
 ---
 title: "How to Humanize AI Content: Make Claude Write Like a Real Person"
+seoTitle: "How to Humanize AI Content So Claude Sounds Human"
+description: "AI writing sounds robotic because of uniform sentences, stock phrases, and hedging. How to fix each one with Claude, plus a free Humanizer skill."
 date: "2026-07-11"
 excerpt: "AI content sounds robotic for predictable reasons: uniform sentences, stock phrases, and hedging. Fix those and it reads human. Here is exactly how to do it with Claude, plus a free downloadable Humanizer skill that does it on every draft, automatically."
 tags: ["Humanize AI Content", "AI Writing", "Claude", "Content", "AI Skills"]

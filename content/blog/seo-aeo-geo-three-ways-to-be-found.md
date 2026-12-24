@@ -1,5 +1,7 @@
 ---
 title: "There Are Now Three Ways to Be Found Online. Most Businesses Are Still Fighting for Only One."
+seoTitle: "SEO vs AEO vs GEO: Three Ways to Be Found Online"
+description: "SEO ranks you on Google, AEO gets you into the AI answer box, and GEO gets ChatGPT to recommend you. What each means and how to show up in all three."
 date: "2026-06-24"
 excerpt: "Search just split into three. SEO gets you ranked on Google, AEO gets you into the AI answer box at the top of the page, and GEO gets tools like ChatGPT to recommend your business by name. Here is what each one means, why ranking number three is no longer enough, and how to start showing up where customers are actually looking in 2026."
 tags: ["SEO", "AEO", "GEO", "AI Search", "Generative Engine Optimization", "Digital Marketing"]
@@ -49,6 +51,6 @@ The good news is that these three layers stack, they do not replace each other. 
 
 Most businesses we talk to are doing a little SEO, nothing on AEO, and have never heard of GEO. That is not a criticism, it is just where the market is, because the rules changed faster than most teams could react.
 
-Cybrum Solutions builds websites and content systems for how people actually search in 2026, not 2020. That means sites structured so the AI answer box and AI assistants can read them, content built to answer real buyer questions, and a presence designed to be recommended, not just ranked. We treat SEO, AEO, and GEO as one connected system, because to the customer it already is.
+Cybrum Solutions builds websites and content systems for how people actually search in 2026, not 2020. That means sites structured so the AI answer box and AI assistants can read them, content built to answer real buyer questions, and a presence designed to be recommended, not just ranked. We treat SEO, AEO, and GEO as one connected system, because to the customer it already is. You can see how that work is done on our [SEO services](/services/seo) page, and for businesses that sell to a city, our [Local SEO services](/services/local-seo) page covers the Google Maps side.
 
 Search is moving from "rank higher" to "be the answer." The only real question is whether your business is ready to be found the new way. If you want to see where you currently show up, and where you are invisible, [book a free AI audit](/#contact) and we will walk through it with you honestly.

@@ -1,5 +1,7 @@
 ---
 title: "Your Clinic's Biggest Competitor Isn't Another Clinic. It's a Phone That Nobody Answered."
+seoTitle: "Missed Calls Are Costing Your Clinic Patients"
+description: "Most clinic appointments are still booked by phone, and about a third of callers hang up unanswered. Why missed calls cost more than any competitor."
 date: "2026-06-17"
 excerpt: "Seventy one percent of dental appointments are still booked by phone, and about a third of callers hang up before anyone answers. Here is why a missed call quietly costs clinics and academies more customers than any competitor does, and how AI chatbots are closing that gap in 2026."
 tags: ["AI Chatbots", "Healthcare Automation", "WhatsApp Automation", "Local Business AI", "Appointment Booking"]

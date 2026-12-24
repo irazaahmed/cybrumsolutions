@@ -28,12 +28,12 @@ export type ServicePage = {
 export const servicePages: ServicePage[] = [
   {
     slug: "ai-automation",
-    metaTitle: "AI Automation & AI Agent Development Services",
+    metaTitle: "AI Automation Agency in Pakistan | AI Agents",
     metaDescription:
-      "AI automation agency building AI agents and automated workflows that run real business processes end to end. Serving Pakistan and clients worldwide.",
+      "AI automation agency in Pakistan building AI agents and automated workflows that run real business processes end to end, for clients in Pakistan and worldwide.",
     name: "Automation & AI Agents",
     eyebrow: "Primary service",
-    h1: "AI automation and AI agents that run your business workflows",
+    h1: "AI automation agency in Pakistan: AI agents that run your workflows",
     intro:
       "Cybrum Solutions is an AI automation agency that builds AI agents and automated pipelines around your actual workflow. Repetitive tasks, handovers, follow-ups, and decisions become systems that run on their own, in your environment, on accounts you own.",
     offerings: [
@@ -89,14 +89,14 @@ export const servicePages: ServicePage[] = [
   },
   {
     slug: "seo",
-    metaTitle: "SEO Services in Karachi | AI-Powered SEO",
+    metaTitle: "SEO Services in Pakistan & Karachi",
     metaDescription:
-      "SEO services in Karachi and across Pakistan: technical SEO, on-page, content, GEO and AEO. AI agents do the research and audits, a human approves every change.",
+      "SEO services in Pakistan and Karachi: technical SEO, on-page, content, GEO and AEO. AI agents do the research and audits, and a human approves every change.",
     name: "SEO Services",
     eyebrow: "SEO · Agentic SEO",
-    h1: "SEO services in Karachi, run by AI agents and checked by a human",
+    h1: "SEO services in Pakistan, run by AI agents and checked by a human",
     intro:
-      "Cybrum Solutions runs SEO for businesses in Karachi, across Pakistan, and abroad. AI agents handle the slow parts: keyword research and clustering, site crawls, content briefs, internal links, and schema checks. A person reviews every change before it goes live, and you see the results in your own Google Search Console.",
+      "Cybrum Solutions is a Karachi-based SEO agency running SEO for businesses across Pakistan and abroad. AI agents handle the slow parts: keyword research and clustering, site crawls, content briefs, internal links, and schema checks. A person reviews every change before it goes live, and you see the results in your own Google Search Console.",
     offerings: [
       {
         title: "Technical SEO",
@@ -155,14 +155,14 @@ export const servicePages: ServicePage[] = [
   },
   {
     slug: "local-seo",
-    metaTitle: "Local SEO Services in Karachi",
+    metaTitle: "Local SEO Services in Pakistan | Google Maps",
     metaDescription:
-      "Local SEO services for Karachi businesses: Google Business Profile, location pages, NAP citations, reviews, and local schema, so nearby customers find you first.",
+      "Local SEO services and a local SEO agency for businesses in Karachi and across Pakistan: Google Business Profile, citations, reviews, and location pages.",
     name: "Local SEO",
     eyebrow: "Local SEO · Karachi",
-    h1: "Local SEO services that help Karachi customers find you on Google",
+    h1: "Local SEO services that help nearby customers find you on Google Maps",
     intro:
-      "When someone nearby searches for what you sell, Google shows a map and three businesses. Local SEO is the work that gets you into that list. Cybrum Solutions sets up and runs the pieces that matter: your Google Business Profile, consistent business details across the web, location pages on your site, local schema, and a steady flow of reviews you actually reply to.",
+      "When someone nearby searches for what you sell, Google shows a map and three businesses. Local SEO is the work that gets you into that list. As a local SEO agency based in Karachi, Cybrum Solutions sets up and runs the pieces that matter: your Google Business Profile, consistent business details across the web, location pages on your site, local schema, and a steady flow of reviews you actually reply to.",
     offerings: [
       {
         title: "Google Business Profile setup and care",
@@ -282,7 +282,7 @@ export const servicePages: ServicePage[] = [
   },
   {
     slug: "web-development",
-    metaTitle: "Next.js Web Development: Fast, Conversion-Focused Sites",
+    metaTitle: "Web Development Company in Pakistan | Next.js",
     metaDescription:
       "Modern web development on Next.js: fast, SEO-ready websites and web apps built end to end, designed to convert visitors into inquiries.",
     name: "Web Development",

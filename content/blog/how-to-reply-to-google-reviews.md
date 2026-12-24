@@ -1,5 +1,7 @@
 ---
 title: "How to Reply to Google Reviews (Even the Angry Ones) Without Sounding Robotic"
+seoTitle: "How to Reply to Google Reviews, Even the Angry Ones"
+description: "What to say to 5-star, 3-star, and 1-star Google reviews so future customers trust you, plus a free AI skill that drafts the replies in your voice."
 date: "2026-07-12"
 excerpt: "Your replies to Google reviews are read by every future customer. Here is the per-rating playbook: what to say to 5 stars, 3 stars, and the 1-star review that ruined your morning, plus a free AI skill that drafts them in your tone."
 tags: ["Google Reviews", "Local SEO", "Reputation", "AI Skills"]
@@ -58,6 +60,6 @@ Download it once, then make Friday morning your review morning: collect the week
 
 ## The bottom line
 
-Every review, good or bad, is a free chance to show hundreds of future customers how you treat people. Silence wastes it, arguing burns it, and a calm, specific reply compounds it week after week.
+Every review, good or bad, is a free chance to show hundreds of future customers how you treat people. Silence wastes it, arguing burns it, and a calm, specific reply compounds it week after week. Reviews are also one of the signals Google weighs for the Maps results, which is why review replies are part of our [Local SEO services](/services/local-seo).
 
 **[Download the Google Review Reply Generator](/skills/google-review-reply-generator)** and clear your unanswered reviews this week. And if reviews are just one of the customer conversations piling up, WhatsApp, inquiries, follow-ups, [book a free AI audit](/contact) and we will map out which of them can answer themselves.

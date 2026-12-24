@@ -1,5 +1,7 @@
 ---
 title: "I Put an AI Agent on My VPS Today and Now I Run It From My Phone"
+seoTitle: "I Run an AI Agent on My VPS From My Phone"
+description: "How I installed Hermes Agent on my own VPS, connected GPT-5-mini, and wired it to Discord so I can command it from my phone, and what I left alone."
 date: "2026-08-26"
 excerpt: "Today I installed Hermes Agent on my own VPS, connected it to OpenAI's GPT-5-mini, and wired it up to Discord so I can command it from my phone. Here is exactly what got built, what I deliberately left alone, and why this is the same thing I sell clients, just pointed at my own infrastructure first."
 tags: ["Founder Update", "AI Agents", "Automation", "Cybrum Solutions"]

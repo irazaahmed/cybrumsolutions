@@ -1,5 +1,7 @@
 ---
 title: "Instagram DM Automation for Pakistani Businesses: How It Actually Works"
+seoTitle: "Instagram DM Automation for Pakistani Businesses"
+description: "In Pakistan, buying happens in Instagram DMs. How CS Chatbot answers DMs, captures leads, and books orders from your Instagram professional account."
 date: "2026-08-23"
 excerpt: "In Pakistan, a huge amount of buying happens in Instagram DMs, not on a website. Here is how connecting your Instagram professional account to CS Chatbot turns those DMs into answered questions, captured leads, and booked appointments — with the same knowledge base as your website and WhatsApp."
 tags: ["Instagram", "CS Chatbot", "Chatbots", "Social Media Automation", "Pakistan", "WhatsApp"]

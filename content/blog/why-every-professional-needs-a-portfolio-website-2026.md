@@ -1,5 +1,7 @@
 ---
 title: "Why Every Professional Needs a Portfolio Website in 2026"
+seoTitle: "Why Every Professional Needs a Portfolio Website"
+description: "A resume gets read once, a LinkedIn profile follows someone else's rules. Why a portfolio website you own is now as essential as a business card."
 date: "2026-07-20"
 excerpt: "A resume gets read once and archived. A LinkedIn profile lives on someone else's rules. A portfolio website works for you 24/7, owned by no one but you. Here is why it has become as essential as a business card, and why the old excuses no longer hold."
 tags: ["Portfolio Website", "Personal Branding", "Web Development", "Freelancing", "Career Growth"]

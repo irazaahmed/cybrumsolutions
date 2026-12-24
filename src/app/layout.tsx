@@ -10,7 +10,7 @@ const baseUrl = site.url;
 
 // Buyer-intent homepage title: leads with the two service lines clients
 // search for (AI agents, SEO) while keeping the brand. Kept under ~60 chars.
-const homeTitle = `${site.name}: AI Agents, SEO & Local SEO Agency`;
+const homeTitle = `${site.name}: AI Automation & SEO Agency in Pakistan`;
 
 const spaceGrotesk = Space_Grotesk({
   variable: "--font-space-grotesk",

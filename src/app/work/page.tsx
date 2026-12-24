@@ -11,7 +11,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { ScrollToTop } from "@/components/visuals/ScrollToTop";
 
 const baseUrl = site.url;
-const title = "Projects: AI Agents, SEO Sites & Web Systems We've Built";
+const title = "Projects: AI Agents, SEO Sites & Web Systems";
 const description =
   "Projects shipped by Cybrum Solutions: AI agents and automation, SEO tool sites, a Local SEO build, MCP knowledge systems, dashboards, and web platforms.";
 

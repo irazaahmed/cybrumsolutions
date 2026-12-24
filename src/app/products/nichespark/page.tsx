@@ -18,9 +18,9 @@ const PRODUCT_SITE = "https://nichespark.tech";
 
 export const metadata: Metadata = {
   // The root layout's title template appends " · Cybrum Solutions".
-  title: "NicheSpark: Free Google Autocomplete Keyword Research Extension",
+  title: "NicheSpark: Free Keyword Research Extension",
   description:
-    "NicheSpark is a free Chrome extension by Cybrum Solutions that collects real Google Autocomplete suggestions with A to Z, prefix, suffix and template research, then saves, deduplicates and exports every long-tail keyword. No account, data stays in your browser.",
+    "Free Chrome extension that collects real Google Autocomplete keywords with A to Z, prefix, and suffix research, then exports them. No account needed.",
   keywords: [
     "NicheSpark",
     "Google Autocomplete keyword research",

@@ -28,6 +28,10 @@ export type BlogMeta = {
   /** Optional ISO date the post was last revised; falls back to `date`. */
   updated: string;
   excerpt: string;
+  /** Optional SERP title (under ~60 chars) when the headline is too long. */
+  seoTitle?: string;
+  /** Optional meta description (under ~160 chars); falls back to a clipped excerpt. */
+  description?: string;
   tags: string[];
   readingTime: string;
   lang: Lang;
@@ -127,6 +131,8 @@ function toMeta(
     date: String(data.date ?? ""),
     updated: String(data.updated ?? data.date ?? ""),
     excerpt: String(data.excerpt ?? ""),
+    ...(data.seoTitle ? { seoTitle: String(data.seoTitle) } : {}),
+    ...(data.description ? { description: String(data.description) } : {}),
     tags: Array.isArray(data.tags) ? data.tags.map(String) : [],
     readingTime: estimateReadingTime(content, lang),
     lang,

@@ -1,5 +1,7 @@
 ---
 title: "How We Audit SEO at Cybrum: An AI Agent With 25 Skills, Not a Dashboard"
+seoTitle: "How We Audit SEO With an AI Agent and 25 Skills"
+description: "Instead of an SEO dashboard, Claude Code with 25 SEO skills and 18 sub-agents runs a full site audit in parallel. How it works and where a human steps in."
 date: "2026-08-27"
 excerpt: "We didn't buy an SEO dashboard. We gave Claude Code 25 SEO skills and 18 sub-agents, and now a full site audit runs the way an agentic workforce should: in parallel, on command. Here is exactly how it works, and the one-page sheet we keep open while we use it."
 tags: ["AI Agents", "SEO", "Automation", "Claude Code"]
@@ -39,7 +41,7 @@ The categories map to how an audit actually unfolds: start with a full-site or s
 
 ## Where this goes next
 
-Right now this is an internal tool — the thing we run before we tell a client what's actually wrong with their site, backed by an agent's output instead of a gut feeling. That's also the shape of what we build for clients under [AI Automation & Agents](/services/ai-automation): a goal goes in, a chain of specialized steps runs on its own, and a decision-ready result comes out the other end. SEO audits just happen to be the workflow we automated for ourselves first.
+Right now this is an internal tool — the thing we run before we tell a client what's actually wrong with their site, backed by an agent's output instead of a gut feeling. That's also the shape of what we build for clients under [AI Automation & Agents](/services/ai-automation): a goal goes in, a chain of specialized steps runs on its own, and a decision-ready result comes out the other end. SEO audits just happen to be the workflow we automated for ourselves first, and it is the same approach behind our [SEO services](/services/seo), with a human checking every change.
 
 ## The bottom line
 

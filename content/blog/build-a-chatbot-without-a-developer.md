@@ -1,5 +1,7 @@
 ---
 title: "You Can Build a Working Chatbot for Your Website in the Next 60 Seconds"
+seoTitle: "Build a Website Chatbot in 60 Seconds, No Developer"
+description: "Paste your URL and watch a chatbot get built live from your own website content, then add it to your WhatsApp number. No developer, no long project."
 date: "2026-07-25"
 excerpt: "Building a chatbot used to mean hiring a developer, writing a scope document, and waiting weeks. Now you paste your URL and watch it happen live, and add it to your own WhatsApp number after. Here is how anyone can build one today, and why your business needs one regardless."
 tags: ["Chatbots", "CS Chatbot", "No-Code", "Website Tools", "Pakistan"]

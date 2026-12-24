@@ -1,5 +1,7 @@
 ---
 title: "What Is an AI-Native Company? (And Why It Is Not the Same as \"Using AI\")"
+seoTitle: "What Is an AI-Native Company? It Is Not Using AI"
+description: "Every company says it uses AI. Being AI-native is different. The real difference, and why it changes what a business can build, ship, and charge."
 date: "2026-07-15"
 excerpt: "Every company now says it \"uses AI.\" That is not the same as being AI-native. Here is the actual difference, and why it changes what a business can build, ship, and charge for."
 tags: ["AI-Native", "Business Strategy", "AI Agents"]

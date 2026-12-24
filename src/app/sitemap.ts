@@ -5,6 +5,7 @@ import { servicePages } from "@/lib/services";
 import { locationPages } from "@/lib/locations";
 import { getPublishedSlugsWithDates } from "@/lib/skills";
 import { prisma } from "@/lib/prisma";
+import { liveChapters } from "@/app/anthropic-exam-prep/_lib/chapters";
 
 const baseUrl = site.url;
 
@@ -139,38 +140,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       url: `${baseUrl}/anthropic-exam-prep`,
       lastModified: PAGE_LAST_MODIFIED.anthropicExamPrep,
     },
-    {
-      url: `${baseUrl}/anthropic-exam-prep/what-ai-actually-is`,
+    // Every live chapter, from the same list the chapter pages render, so a
+    // new chapter can never be missing from the sitemap.
+    ...liveChapters.map((c) => ({
+      url: `${baseUrl}/anthropic-exam-prep/${c.slug}`,
       lastModified: PAGE_LAST_MODIFIED.anthropicExamPrep,
-    },
-    {
-      url: `${baseUrl}/anthropic-exam-prep/ai-fluency`,
-      lastModified: PAGE_LAST_MODIFIED.anthropicExamPrep,
-    },
-    {
-      url: `${baseUrl}/anthropic-exam-prep/ai-prompting-2026`,
-      lastModified: PAGE_LAST_MODIFIED.anthropicExamPrep,
-    },
-    {
-      url: `${baseUrl}/anthropic-exam-prep/claude-chatgpt-101`,
-      lastModified: PAGE_LAST_MODIFIED.anthropicExamPrep,
-    },
-    {
-      url: `${baseUrl}/anthropic-exam-prep/skills-connectors`,
-      lastModified: PAGE_LAST_MODIFIED.anthropicExamPrep,
-    },
-    {
-      url: `${baseUrl}/anthropic-exam-prep/general-agents-web`,
-      lastModified: PAGE_LAST_MODIFIED.anthropicExamPrep,
-    },
-    {
-      url: `${baseUrl}/anthropic-exam-prep/workflow-design-diagnosis`,
-      lastModified: PAGE_LAST_MODIFIED.anthropicExamPrep,
-    },
-    {
-      url: `${baseUrl}/anthropic-exam-prep/governance-risk-responsible-use`,
-      lastModified: PAGE_LAST_MODIFIED.anthropicExamPrep,
-    },
+    })),
     ...postEntries,
   ];
 }

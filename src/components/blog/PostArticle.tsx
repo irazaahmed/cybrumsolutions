@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import {
   getAllPosts,
   getAvailableLangs,
@@ -10,6 +10,7 @@ import {
   type Lang,
 } from "@/lib/blog";
 import { site, contact } from "@/lib/site";
+import { getServicePage } from "@/lib/services";
 import { Logo } from "@/components/ui/Logo";
 import { JsonLd } from "@/components/JsonLd";
 import { ScrollProgress } from "@/components/visuals/ScrollProgress";
@@ -93,6 +94,30 @@ function ogLocale(lang: Lang): string {
 }
 
 /** Shared metadata for a post page in any language. */
+/** Clip text to ~155 chars on a word boundary for a meta description. */
+function clipDescription(text: string, max = 155): string {
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max);
+  const at = cut.lastIndexOf(" ");
+  return `${cut.slice(0, at > 80 ? at : max).replace(/[,;:.\s]+$/, "")}...`;
+}
+
+/**
+ * Picks the one service page a post naturally leads to, from the English
+ * post's tags (translations share the same slug). Gives every article a
+ * contextual internal link into the money pages.
+ */
+function serviceForTags(tags: string[]) {
+  const t = tags.map((x) => x.toLowerCase()).join(" | ");
+  let slug: string | null = null;
+  if (/local seo|google reviews|reputation|google maps/.test(t)) slug = "local-seo";
+  else if (/\bseo\b|\baeo\b|\bgeo\b|ai search|generative engine/.test(t)) slug = "seo";
+  else if (/chatbot|assistant/.test(t)) slug = "ai-chatbots";
+  else if (/web development|portfolio|order management|website/.test(t)) slug = "web-development";
+  else if (/automation|agent|workflow|ai skills|n8n/.test(t)) slug = "ai-automation";
+  return slug ? getServicePage(slug) : undefined;
+}
+
 export function buildPostMetadata(slug: string, lang: Lang): Metadata {
   const post = getPostBySlug(slug, lang);
   if (!post) return { title: "Post not found" };
@@ -114,14 +139,21 @@ export function buildPostMetadata(slug: string, lang: Lang): Metadata {
   // rather than folded into the English canonical.
   const canonicalLang: Lang = post.lang;
 
+  // SERP title and description: Google cuts titles past ~60 characters and
+  // descriptions past ~160, so posts carry a short `seoTitle`/`description`
+  // in frontmatter. Without them, fall back to the headline and a clipped
+  // excerpt. The H1 on the page stays the full headline either way.
+  const metaTitle = { absolute: post.seoTitle ?? post.title };
+  const metaDescription = post.description ?? clipDescription(post.excerpt);
+
   return {
-    title: post.title,
-    description: post.excerpt,
+    title: metaTitle,
+    description: metaDescription,
     keywords: post.tags,
     alternates: { canonical: pathFor(slug, canonicalLang), languages },
     openGraph: {
-      title: post.title,
-      description: post.excerpt,
+      title: post.seoTitle ?? post.title,
+      description: metaDescription,
       url: `${baseUrl}${pathFor(slug, post.lang)}`,
       type: "article",
       publishedTime: post.date,
@@ -145,8 +177,8 @@ export function buildPostMetadata(slug: string, lang: Lang): Metadata {
     },
     twitter: {
       card: "summary_large_image",
-      title: post.title,
-      description: post.excerpt,
+      title: post.seoTitle ?? post.title,
+      description: metaDescription,
     },
   };
 }
@@ -162,6 +194,8 @@ export function PostArticle({ slug, lang }: { slug: string; lang: Lang }) {
 
   // Up to three other English posts for the "related" rail: keeps articles
   // internally linked instead of orphaned at the bottom of each post.
+  const enTags = getAllPosts().find((p) => p.slug === slug)?.tags ?? post.tags;
+  const relatedService = serviceForTags(enTags);
   const related = getAllPosts()
     .filter((p) => p.slug !== slug)
     .slice(0, 3);
@@ -377,6 +411,26 @@ export function PostArticle({ slug, lang }: { slug: string; lang: Lang }) {
             <div className="pdf-author-foot">www.cybrumsolutions.dev</div>
           </section>
         </div>
+
+        {relatedService && (
+          <aside className="no-print mt-14 rounded-3xl border border-accent/25 bg-gradient-to-b from-accent/10 to-transparent p-6 sm:p-8">
+            <p className="text-xs font-medium uppercase tracking-[0.2em] text-accent-bright">
+              Related service
+            </p>
+            <h2 className="mt-2 font-heading text-xl font-semibold tracking-tight sm:text-2xl">
+              {relatedService.name}
+            </h2>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted sm:text-base">
+              {relatedService.metaDescription}
+            </p>
+            <Link
+              href={`/services/${relatedService.slug}`}
+              className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-accent-bright transition-colors hover:text-foreground"
+            >
+              See {relatedService.name.toLowerCase()} <ArrowRight size={15} />
+            </Link>
+          </aside>
+        )}
 
         {related.length > 0 && (
           <div className="no-print mt-16 border-t border-border pt-10">

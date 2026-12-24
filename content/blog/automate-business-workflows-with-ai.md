@@ -1,5 +1,7 @@
 ---
 title: "How to Automate Business Workflows End to End with AI"
+seoTitle: "How to Automate Business Workflows End to End with AI"
+description: "Real automation is a system that runs a process from start to finish, not one tool or prompt. How we automate a workflow so it actually runs in production."
 date: "2026-06-02"
 excerpt: "Real automation is not a single tool or a clever prompt. It is a system that takes a process from start to finish. Here is how we approach automating a workflow so it actually runs in production."
 tags: ["Automation", "Workflows", "AI Agents"]

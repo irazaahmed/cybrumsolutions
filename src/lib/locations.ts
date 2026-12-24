@@ -33,7 +33,7 @@ export const locationPages: LocationPage[] = [
   {
     slug: "ai-automation-karachi",
     place: "Karachi",
-    metaTitle: "AI Automation Company in Karachi | Cybrum Solutions",
+    metaTitle: "AI Automation Company in Karachi",
     metaDescription:
       "AI automation and AI agents for Karachi businesses. Cybrum Solutions builds automated workflows, chatbots, and systems that run real work, end to end. Free audit.",
     eyebrow: "AI Automation · Karachi",
@@ -94,7 +94,7 @@ export const locationPages: LocationPage[] = [
   {
     slug: "ai-agency-pakistan",
     place: "Pakistan",
-    metaTitle: "AI Agency in Pakistan | AI Agents & Automation | Cybrum",
+    metaTitle: "AI Agency in Pakistan: AI Agents & Automation",
     metaDescription:
       "Cybrum Solutions is an AI agency in Pakistan building AI agents, automation, and custom chatbots for businesses nationwide and worldwide. Free AI audit, end to end.",
     eyebrow: "AI Agency · Pakistan",

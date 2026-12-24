@@ -44,12 +44,12 @@ const chapter = chapters.find((c) => c.slug === "ai-prompting-2026")!;
 const prevChapter = getPrevLiveChapter("ai-prompting-2026");
 const nextChapter = getNextLiveChapter("ai-prompting-2026");
 
-const pageTitle = `${chapter.title} — Anthropic Exam Prep`;
+const pageTitle = `${chapter.title} | Anthropic Exam Prep`;
 const pageDescription =
   "13 concepts jo AI ke sath achi tarah kaam karna sikhate hain, Agent Factory book se liya gaya Roman Urdu revision guide, self-test quiz ke saath.";
 
 export const metadata: Metadata = {
-  title: pageTitle,
+  title: { absolute: pageTitle },
   description: pageDescription,
   alternates: { canonical: "/anthropic-exam-prep/ai-prompting-2026" },
   openGraph: {

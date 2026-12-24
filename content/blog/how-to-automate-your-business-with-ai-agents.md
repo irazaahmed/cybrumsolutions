@@ -1,5 +1,7 @@
 ---
 title: "How to Automate Your Business with AI Agents: A Step-by-Step Guide"
+seoTitle: "How to Automate Your Business With AI Agents: Steps"
+description: "Pick one workflow, prove the win, then scale. The step-by-step playbook we use to automate a business with AI agents, with real costs and mistakes to avoid."
 date: "2026-06-11"
 excerpt: "You do not automate a business by buying a tool. You do it by picking one workflow, proving the win, and scaling from there. Here is the exact step-by-step playbook we use, including what it costs and the mistakes to avoid."
 tags: ["AI Agents", "Automation", "Guide"]

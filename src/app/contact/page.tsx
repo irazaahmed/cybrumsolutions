@@ -9,9 +9,9 @@ import { JsonLd } from "@/components/JsonLd";
 import { site } from "@/lib/site";
 
 const baseUrl = site.url;
-const title = "Contact: Book a Free AI Audit";
+const title = "Contact Us: Free AI and SEO Audit";
 const description =
-  "Book a free AI audit with Cybrum Solutions. Tell us the workflow you want automated and get an honest answer on what is worth building, with rough cost and timeline. WhatsApp and LinkedIn available.";
+  "Book a free AI or SEO audit with Cybrum Solutions in Karachi. Get an honest answer on what to build or fix, with cost and timeline. WhatsApp available.";
 
 export const metadata: Metadata = {
   title,

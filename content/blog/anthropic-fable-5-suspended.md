@@ -1,5 +1,7 @@
 ---
 title: "Anthropic Fable 5 Suspended by US Government: What Happened and What It Means for AI Users"
+seoTitle: "Anthropic Fable 5 Suspended: What Happened and Why"
+description: "The US government suspended Anthropic's Fable 5 and Mythos 5 on June 12, 2026. What the security claim was, why Anthropic disagreed, and what it means."
 date: "2026-06-13"
 excerpt: "The US government suspended Anthropic's Fable 5 and Mythos 5 models on June 12, 2026 over a national security concern. Here is what the jailbreak claim actually was, why Anthropic publicly disagreed, and what businesses using AI tools should know right now."
 tags: ["AI News", "Anthropic", "AI Regulation", "Fable 5", "AI Models", "AI Policy"]

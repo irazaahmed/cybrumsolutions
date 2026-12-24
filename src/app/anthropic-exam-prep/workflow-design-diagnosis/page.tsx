@@ -47,12 +47,12 @@ const chapter = chapters.find((c) => c.slug === "workflow-design-diagnosis")!;
 const prevChapter = getPrevLiveChapter("workflow-design-diagnosis");
 const nextChapter = getNextLiveChapter("workflow-design-diagnosis");
 
-const pageTitle = `${chapter.title} — Anthropic Exam Prep`;
+const pageTitle = `${chapter.title} | Anthropic Exam Prep`;
 const pageDescription =
-  "Delegation map kaise banayein, kaunsa step AI ko dena hai kaunsa human ko, bad output ko diagnose kaise karein, aur fix ko permanent kaise banayein, Agent Factory book se liya gaya Roman Urdu revision guide, self-test quiz ke saath.";
+  "Delegation map, kaunsa step AI ko aur kaunsa human ko, bad output ka diagnosis aur fix ko permanent banana: Agent Factory ka Roman Urdu guide.";
 
 export const metadata: Metadata = {
-  title: pageTitle,
+  title: { absolute: pageTitle },
   description: pageDescription,
   alternates: { canonical: "/anthropic-exam-prep/workflow-design-diagnosis" },
   openGraph: {

@@ -46,12 +46,12 @@ const chapter = chapters.find((c) => c.slug === "ai-fluency")!;
 const nextChapter = getNextLiveChapter("ai-fluency");
 const prevChapter = getPrevLiveChapter("ai-fluency");
 
-const pageTitle = `${chapter.title} — Anthropic Exam Prep`;
+const pageTitle = `${chapter.title} | Anthropic Exam Prep`;
 const pageDescription =
   "AI Fluency ke 4Ds — Delegation, Description, Discernment, Diligence — ka Agent Factory book se liya gaya Roman Urdu revision guide, self-test quiz ke saath.";
 
 export const metadata: Metadata = {
-  title: pageTitle,
+  title: { absolute: pageTitle },
   description: pageDescription,
   alternates: { canonical: "/anthropic-exam-prep/ai-fluency" },
   openGraph: {

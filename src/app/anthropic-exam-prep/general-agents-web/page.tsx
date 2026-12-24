@@ -50,12 +50,12 @@ const chapter = chapters.find((c) => c.slug === "general-agents-web")!;
 const prevChapter = getPrevLiveChapter("general-agents-web");
 const nextChapter = getNextLiveChapter("general-agents-web");
 
-const pageTitle = `${chapter.title} — Anthropic Exam Prep`;
+const pageTitle = `${chapter.title} | Anthropic Exam Prep`;
 const pageDescription =
-  "Chat box aur agent surface ka farq, cloud vs local session, file custody ke 3 tiers, human gate, aur scheduling, Agent Factory book se liya gaya Roman Urdu revision guide, self-test quiz ke saath.";
+  "Chat box vs agent surface, cloud vs local session, file custody ke 3 tiers, human gate aur scheduling: Agent Factory ka Roman Urdu revision guide.";
 
 export const metadata: Metadata = {
-  title: pageTitle,
+  title: { absolute: pageTitle },
   description: pageDescription,
   alternates: { canonical: "/anthropic-exam-prep/general-agents-web" },
   openGraph: {

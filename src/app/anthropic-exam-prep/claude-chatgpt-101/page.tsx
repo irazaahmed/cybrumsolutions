@@ -43,12 +43,12 @@ const chapter = chapters.find((c) => c.slug === "claude-chatgpt-101")!;
 const prevChapter = getPrevLiveChapter("claude-chatgpt-101");
 const nextChapter = getNextLiveChapter("claude-chatgpt-101");
 
-const pageTitle = `${chapter.title} — Anthropic Exam Prep`;
+const pageTitle = `${chapter.title} | Anthropic Exam Prep`;
 const pageDescription =
   "Claude aur ChatGPT ke workspace ko practically chalane ka, Agent Factory book se liya gaya Roman Urdu revision guide, self-test quiz ke saath.";
 
 export const metadata: Metadata = {
-  title: pageTitle,
+  title: { absolute: pageTitle },
   description: pageDescription,
   alternates: { canonical: "/anthropic-exam-prep/claude-chatgpt-101" },
   openGraph: {

@@ -28,7 +28,7 @@ const HERO = {
 
 const title = "Skills Library: AI & Claude Code Skills";
 const description =
-  "Download practical AI and Claude Code skills from Cybrum Solutions as ready-to-use Markdown files. Browse, search, and drop them straight into Claude Code or your own agents.";
+  "Download practical AI and Claude Code skills from Cybrum Solutions as ready-to-use Markdown files, then drop them into Claude Code or your own agents.";
 
 export const metadata: Metadata = {
   title,

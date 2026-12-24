@@ -10,7 +10,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { ScrollToTop } from "@/components/visuals/ScrollToTop";
 
 const baseUrl = site.url;
-const title = "Services: AI Agents, SEO, Local SEO, Chatbots & Web";
+const title = "Services: AI Agents, SEO & Local SEO";
 const description =
   "Cybrum Solutions services: AI agents and automation, SEO and Local SEO run with AI agents and human review, custom chatbots, and web development on Next.js.";
 

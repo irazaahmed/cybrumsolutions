@@ -29,9 +29,9 @@ import { ScrollToTop } from "@/components/visuals/ScrollToTop";
 import { BlogToc } from "@/components/blog/BlogToc";
 import type { TocItem } from "@/lib/blog";
 
-const pageTitle = "GIAIC Quarter 5 Mid Term: AI Agent Factory Study Notes";
+const pageTitle = "GIAIC Quarter 5 Mid Term Study Notes";
 const pageDescription =
-  "Panaversity Agent Factory Foundations course ke saare chapters ka detailed Roman Urdu revision guide: Orientation, How to Think in the AI Era, What AI Actually Is, Prompting 2026, Markdown In HTML Out, Code You Never Write, Skills and Connectors. Cheat sheet aur self-test quiz ke saath.";
+  "GIAIC Quarter 5 mid term ke liye Agent Factory Foundations ke saare chapters ka Roman Urdu revision guide, cheat sheet aur self-test quiz ke saath.";
 
 export const metadata: Metadata = {
   title: pageTitle,
