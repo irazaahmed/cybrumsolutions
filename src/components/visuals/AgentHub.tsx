@@ -16,9 +16,9 @@ const orbit = [
   { label: "Chatbots" },
   { label: "Web Dev" },
   { label: "Workflows" },
-  { label: "Integrations" },
+  { label: "SEO" },
   { label: "n8n" },
-  { label: "LLM Apps" },
+  { label: "Local SEO" },
 ];
 
 /**

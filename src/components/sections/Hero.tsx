@@ -16,8 +16,8 @@ const ease = [0.22, 1, 0.36, 1] as const;
 
 /* Headline split into chunks so each word rises in on its own beat.
    The shimmer phrase animates as one unit to keep its gradient intact. */
-const headlineLead = ["AI", "agents", "and", "automation", "that"];
-const headlineTail = ["not", "just", "the", "demo."];
+const headlineLead = ["AI", "agents", "that"];
+const headlineTail = ["and", "SEO", "that", "gets", "you", "found."];
 
 function Word({
   children,
@@ -120,7 +120,7 @@ export function Hero() {
           >
             <span>We build</span>
             <RotatingWords
-              words={["automation pipelines", "AI agents", "custom chatbots", "web systems"]}
+              words={["AI agents", "SEO that ranks", "Local SEO", "automation pipelines", "custom chatbots", "web systems"]}
               className="font-semibold"
             />
           </motion.div>

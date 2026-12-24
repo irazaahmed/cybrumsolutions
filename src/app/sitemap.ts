@@ -19,12 +19,12 @@ const baseUrl = site.url;
 // changed" on every deploy. Bump the relevant entry by hand the next time a
 // page's actual content changes.
 const PAGE_LAST_MODIFIED: Record<string, string> = {
-  home: "2026-08-12T10:22:45+05:00",
-  services: "2026-07-04T21:57:46+05:00",
-  serviceDetail: "2026-07-12T23:09:41+05:00",
+  home: "2026-12-24T21:00:00+05:00",
+  services: "2026-12-24T21:00:00+05:00",
+  serviceDetail: "2026-12-24T21:00:00+05:00",
   about: "2026-08-10T11:43:37+05:00",
   contact: "2026-07-12T23:09:41+05:00",
-  work: "2026-07-12T23:09:41+05:00",
+  work: "2026-12-24T21:00:00+05:00",
   chatbotProduct: "2026-08-08T13:44:26+05:00",
   nichesparkProduct: "2026-10-12T15:30:00+05:00",
   location: "2026-07-08T17:33:55+05:00",

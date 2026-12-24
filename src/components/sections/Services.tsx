@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Workflow, MessageSquareText, Code2, ArrowRight } from "lucide-react";
+import { Workflow, MessageSquareText, Code2, ArrowRight, Search, MapPin } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { Section } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -10,6 +10,8 @@ import { primaryCta } from "@/lib/site";
 
 const icons: Record<string, LucideIcon> = {
   automation: Workflow,
+  seo: Search,
+  "local-seo": MapPin,
   chatbots: MessageSquareText,
   web: Code2,
 };
@@ -40,7 +42,7 @@ export function Services() {
             What <span className="text-gradient">Cybrum Solutions</span> builds
           </>
         }
-        intro="AI agents, automation, custom chatbots, and web development, built end to end with automation at the core."
+        intro="AI agents and automation, SEO and Local SEO, custom chatbots, and web development. One partner, with AI agents at the core of every service."
       />
 
       <div className="mt-14 flex flex-col gap-6">

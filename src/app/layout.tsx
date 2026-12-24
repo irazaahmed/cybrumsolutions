@@ -8,9 +8,9 @@ import "./globals.css";
 
 const baseUrl = site.url;
 
-// Buyer-intent homepage title: leads with the service term clients actually
-// search ("AI Automation Agency") while keeping the brand. Kept under ~60 chars.
-const homeTitle = `${site.name}: AI Automation Agency & AI Agents`;
+// Buyer-intent homepage title: leads with the two service lines clients
+// search for (AI agents, SEO) while keeping the brand. Kept under ~60 chars.
+const homeTitle = `${site.name}: AI Agents, SEO & Local SEO Agency`;
 
 const spaceGrotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
@@ -79,6 +79,13 @@ export const metadata: Metadata = {
     "AI skills library",
     "Claude Code skills",
     "n8n vs Zapier",
+    "SEO services Karachi",
+    "SEO agency Pakistan",
+    "local SEO services Karachi",
+    "Google Business Profile optimization",
+    "AI SEO agency",
+    "agentic SEO",
+    "GEO and AEO",
   ],
   authors: [{ name: site.founder, url: contact.portfolio }],
   creator: site.founder,
@@ -149,7 +156,7 @@ const jsonLd = {
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         "@id": `${baseUrl}/#ai-services-catalog`,
-        name: "AI Services",
+        name: "AI and SEO Services",
         itemListElement: [
           {
             "@type": "Offer",
@@ -157,6 +164,22 @@ const jsonLd = {
               "@type": "Service",
               name: "Automation & AI Agents",
               url: `${baseUrl}/services/ai-automation`,
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "SEO Services",
+              url: `${baseUrl}/services/seo`,
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Local SEO",
+              url: `${baseUrl}/services/local-seo`,
             },
           },
           {

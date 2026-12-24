@@ -6,14 +6,14 @@ import { site } from "@/lib/site";
 import { BlogNav } from "@/components/blog/BlogNav";
 import { Footer } from "@/components/layout/Footer";
 import { Reveal } from "@/components/ui/Reveal";
-import { ProjectCard } from "@/components/ui/ProjectCard";
+import { WorkGrid } from "@/components/work/WorkGrid";
 import { JsonLd } from "@/components/JsonLd";
 import { ScrollToTop } from "@/components/visuals/ScrollToTop";
 
 const baseUrl = site.url;
-const title = "Projects: AI Agents, Automation & Web Systems I've Built";
+const title = "Projects: AI Agents, SEO Sites & Web Systems We've Built";
 const description =
-  "Every project shipped by Cybrum Solutions: AI systems, automation, e-commerce, dashboards, and web platforms, each with a live deployment and open source code.";
+  "Projects shipped by Cybrum Solutions: AI agents and automation, SEO tool sites, a Local SEO build, MCP knowledge systems, dashboards, and web platforms.";
 
 export const metadata: Metadata = {
   title,
@@ -72,18 +72,12 @@ export default function WorkPage() {
             Everything I&apos;ve <span className="text-gradient">built</span>
           </h1>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
-            {work.intro} Every project below has a live deployment and public
-            source code, see them running for yourself.
+            {work.intro} Most have a live link you can open right now, and many
+            have public source code. Filter by AI, SEO, or web below.
           </p>
         </Reveal>
 
-        <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {work.projects.map((project, i) => (
-            <Reveal key={project.title} delay={(i % 3) * 0.08} className="h-full">
-              <ProjectCard project={project} />
-            </Reveal>
-          ))}
-        </div>
+        <WorkGrid projects={work.projects} />
 
         {/* CTA */}
         <Reveal className="mt-16">
@@ -92,9 +86,9 @@ export default function WorkPage() {
               Want a system like these for your business?
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-muted sm:text-base">
-              Tell us the workflow you want automated or the platform you want
-              built. The free AI audit gives you an honest plan, cost, and
-              timeline before any commitment.
+              Tell us the workflow you want automated, the site you want to
+              rank, or the platform you want built. The free audit gives you an
+              honest plan, cost, and timeline before any commitment.
             </p>
             <Link
               href="/contact"

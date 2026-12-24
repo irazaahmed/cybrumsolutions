@@ -7,6 +7,7 @@ import { FloatingDock } from "@/components/visuals/FloatingDock";
 import { Hero } from "@/components/sections/Hero";
 import { Showcase } from "@/components/sections/Showcase";
 import { Services } from "@/components/sections/Services";
+import { AgenticSeo } from "@/components/sections/AgenticSeo";
 import { VisionMission } from "@/components/sections/VisionMission";
 import { WhyCybrum } from "@/components/sections/WhyCybrum";
 import { HowItWorks } from "@/components/sections/HowItWorks";
@@ -35,6 +36,7 @@ export default function Home() {
         <Hero />
         <Showcase />
         <Services />
+        <AgenticSeo />
         <VisionMission />
         <Products />
         <WhyCybrum />

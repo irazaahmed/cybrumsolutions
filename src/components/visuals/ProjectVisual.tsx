@@ -3,7 +3,8 @@ import type { ProjectVisualKind } from "@/lib/content";
 /**
  * Decorative, CSS-built preview header for a Work card. Honest by design:
  * stylized UI sketches instead of fake screenshots, one motif per project
- * kind (chat thread, translation pipeline, node graph, storefront, dashboard).
+ * kind (chat thread, translation pipeline, node graph, storefront, dashboard,
+ * search results, local map pack).
  */
 export function ProjectVisual({ kind }: { kind: ProjectVisualKind }) {
   return (
@@ -229,6 +230,49 @@ const visuals: Record<ProjectVisualKind, React.ReactNode> = {
             className={`pv-grow flex-1 rounded-sm ${i === 5 ? "bg-accent/80" : "bg-accent/30"}`}
             style={{ height: `${h}%`, animationDelay: `${i * 0.12}s` }}
           />
+        ))}
+      </div>
+    </div>
+  ),
+
+  /* Search results: query bar and a highlighted result at the top */
+  serp: (
+    <div className="flex w-full max-w-[14rem] flex-col gap-2">
+      <div className="flex items-center gap-2 rounded-full border border-border bg-card/90 px-3 py-1.5">
+        <span className="h-2 w-2 rounded-full border border-accent-bright" />
+        <Bar w="6rem" />
+      </div>
+      <div className="serp-rise flex flex-col gap-1.5 rounded-lg border border-accent/50 bg-accent/10 p-2">
+        <Bar w="70%" strong />
+        <Bar w="90%" />
+      </div>
+      <div className="flex flex-col gap-1.5 rounded-lg border border-border bg-card/90 p-2">
+        <Bar w="55%" />
+        <Bar w="80%" />
+      </div>
+    </div>
+  ),
+
+  /* Local map pack: a pin on a street grid beside listing rows */
+  map: (
+    <div className="flex w-full max-w-[14rem] items-center gap-3">
+      <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-lg border border-border bg-card/90">
+        <span className="absolute left-0 right-0 top-1/3 h-px bg-foreground/15" />
+        <span className="absolute left-0 right-0 top-2/3 h-px bg-foreground/15" />
+        <span className="absolute bottom-0 top-0 left-1/3 w-px bg-foreground/15" />
+        <span className="absolute bottom-0 top-0 left-2/3 w-px bg-foreground/15" />
+        <span className="pv-pin absolute left-[42%] top-[28%]">
+          <span className="flex h-5 w-5 rotate-45 items-center justify-center rounded-full rounded-br-none bg-accent/90">
+            <span className="h-1.5 w-1.5 rounded-full bg-white" />
+          </span>
+        </span>
+      </div>
+      <div className="flex flex-1 flex-col gap-2">
+        {["80%", "65%", "70%"].map((w, i) => (
+          <div key={i} className={`flex flex-col gap-1 rounded-md border p-1.5 ${i === 0 ? "border-accent/50 bg-accent/10" : "border-border bg-card/90"}`}>
+            <Bar w={w} strong={i === 0} />
+            <span className="text-[8px] leading-none tracking-widest text-accent-bright">{i === 0 ? "★★★★★" : ""}</span>
+          </div>
         ))}
       </div>
     </div>

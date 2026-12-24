@@ -88,6 +88,138 @@ export const servicePages: ServicePage[] = [
     ],
   },
   {
+    slug: "seo",
+    metaTitle: "SEO Services in Karachi | AI-Powered SEO Agency",
+    metaDescription:
+      "SEO services in Karachi and across Pakistan: technical SEO, on-page, content, GEO and AEO. AI agents do the research and audits, a human approves every change.",
+    name: "SEO Services",
+    eyebrow: "SEO · Agentic SEO",
+    h1: "SEO services in Karachi, run by AI agents and checked by a human",
+    intro:
+      "Cybrum Solutions runs SEO for businesses in Karachi, across Pakistan, and abroad. AI agents handle the slow parts: keyword research and clustering, site crawls, content briefs, internal links, and schema checks. A person reviews every change before it goes live, and you see the results in your own Google Search Console.",
+    offerings: [
+      {
+        title: "Technical SEO",
+        description:
+          "Crawling and indexing fixes, sitemaps and robots.txt, canonical tags, Core Web Vitals, redirects, and structured data, so Google can find, read, and trust every important page.",
+      },
+      {
+        title: "Keyword research and content planning",
+        description:
+          "Keywords grouped into clusters by search intent, mapped to one page each so pages do not compete with each other, and turned into a content plan you can run month after month.",
+      },
+      {
+        title: "On-page SEO and content",
+        description:
+          "Titles, headings, FAQs, internal links, and content briefs written for people first. AI drafts are edited by a human so nothing reads like mass-produced filler.",
+      },
+      {
+        title: "GEO and AEO for AI search",
+        description:
+          "Clear answers, entity-rich pages, schema, and llms.txt so Google AI Overviews, ChatGPT search, and other AI tools can understand your business and cite it as a source.",
+      },
+    ],
+    useCases: [
+      "A website that gets almost no impressions in Google Search Console",
+      "Pages that are live but not indexed, or indexed but ranking nowhere",
+      "A blog with many posts and no clear keyword plan behind them",
+      "A redesign or domain move that must not lose existing rankings",
+      "Competitors showing up in AI answers while your business does not",
+    ],
+    delivery: [
+      "Every engagement starts with a free audit of your site and Search Console data: what is broken, what is missing, and which keywords are realistic for you now. You get a written plan with priorities before any commitment.",
+      "Technical fixes usually land in the first 2 to 4 weeks. Rankings take longer: for most sites the first clear movement shows in 3 to 6 months, and competitive keywords can take more. We report impressions, clicks, and indexed pages every month so the progress is visible either way.",
+    ],
+    faqs: [
+      {
+        question: "What do your SEO services include?",
+        answer:
+          "Technical SEO, keyword research and clustering, on-page optimization, content planning and writing, internal linking, schema markup, and GEO and AEO so AI search tools can cite you. The audit decides which of these your site needs first.",
+      },
+      {
+        question: "How do AI agents make SEO better?",
+        answer:
+          "Agents are fast and consistent at research and checks: grouping thousands of keywords, crawling every page, and flagging schema or canonical problems. They are not trusted to publish on their own. A human reviews every change, because a wrong edit on a live site can cost rankings.",
+      },
+      {
+        question: "How long does SEO take to show results?",
+        answer:
+          "Technical fixes can show in indexing within weeks. Ranking and traffic gains usually take 3 to 6 months and depend on your niche, competition, and starting point. Anyone promising guaranteed first-page rankings is not being honest.",
+      },
+      {
+        question: "Do you build backlinks?",
+        answer:
+          "We earn links through useful content, real local and industry mentions, and outreach. We do not buy cheap or spammy links, because they risk a Google manual action that can wipe out your rankings.",
+      },
+    ],
+  },
+  {
+    slug: "local-seo",
+    metaTitle: "Local SEO Services in Karachi | Google Maps & GBP",
+    metaDescription:
+      "Local SEO services for Karachi businesses: Google Business Profile, location pages, NAP citations, reviews, and local schema, so nearby customers find you first.",
+    name: "Local SEO",
+    eyebrow: "Local SEO · Karachi",
+    h1: "Local SEO services that help Karachi customers find you on Google",
+    intro:
+      "When someone nearby searches for what you sell, Google shows a map and three businesses. Local SEO is the work that gets you into that list. Cybrum Solutions sets up and runs the pieces that matter: your Google Business Profile, consistent business details across the web, location pages on your site, local schema, and a steady flow of reviews you actually reply to.",
+    offerings: [
+      {
+        title: "Google Business Profile setup and care",
+        description:
+          "Correct categories, services, hours, photos, and posts, with the profile linked to the right page on your site. We also embed your map listing so customers and Google see the same details everywhere.",
+      },
+      {
+        title: "NAP consistency and citations",
+        description:
+          "Your business name, address, and phone number made identical across your site, directories, and social profiles, and listed on the local directories that matter for your industry.",
+      },
+      {
+        title: "Location and service pages",
+        description:
+          "One strong page for your main city on the homepage and service pages, plus one page per extra city you serve, each with its own content instead of copied templates.",
+      },
+      {
+        title: "Reviews and reputation",
+        description:
+          "A simple system for asking happy customers for Google reviews, and replies to every review, good or bad, written in your voice. No fake reviews, ever.",
+      },
+    ],
+    useCases: [
+      "Your business does not show in Google Maps for your own service in your area",
+      "Competitors with worse service outrank you in the local pack",
+      "Your phone number or address is different on different websites",
+      "You have reviews but never reply to them, or have very few",
+      "You serve several cities but your website only talks about one",
+    ],
+    delivery: [
+      "We start with a free local audit: your Google Business Profile, how you appear in Maps for your main searches, your citations, your reviews, and your website's local pages. You get a ranked list of fixes and a plan.",
+      "Profile and citation fixes usually take 2 to 4 weeks. Movement in the local pack depends on your distance to the searcher, your competition, and your reviews, so we track it every month and adjust instead of promising a fixed position.",
+    ],
+    faqs: [
+      {
+        question: "What is Local SEO?",
+        answer:
+          "Local SEO is the work that helps a business appear when people nearby search for its services, mainly in Google Maps and the local pack. It covers the Google Business Profile, consistent business details across the web, local pages on the website, local schema, and reviews.",
+      },
+      {
+        question: "Do I need a website for Local SEO?",
+        answer:
+          "A Google Business Profile can rank without one, but a website with a strong page for each service and location gives Google far more to trust and gives customers a reason to call you instead of the next listing. Cybrum Solutions can build or fix that website as part of the work.",
+      },
+      {
+        question: "Can you get my business to number one on Google Maps?",
+        answer:
+          "Nobody can promise a fixed Maps position, because the searcher's distance from you changes the results. What we can do is make your profile, website, citations, and reviews as strong as possible, then show you the results in monthly reports.",
+      },
+      {
+        question: "Do you work with businesses outside Karachi?",
+        answer:
+          "Yes. Local SEO works the same way in any city in Pakistan, and for businesses abroad. We have built local service sites for markets outside Pakistan too, with service-area pages for each nearby town.",
+      },
+    ],
+  },
+  {
     slug: "ai-chatbots",
     metaTitle: "Custom AI Chatbot & Assistant Development",
     metaDescription:

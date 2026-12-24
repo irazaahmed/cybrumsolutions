@@ -12,7 +12,7 @@ export const site = {
    *  URL so the base is never recomputed inline across pages. */
   url: "https://www.cybrumsolutions.dev",
   description:
-    "Cybrum Solutions is an AI-native company in Karachi, Pakistan, building AI agents, automation, chatbots, and web systems for clients worldwide, built end to end.",
+    "Cybrum Solutions is an agentic AI and SEO company in Karachi, Pakistan: AI agents, automation, chatbots, SEO, and Local SEO for clients in Pakistan and worldwide.",
   founder: "Ahmed Raza",
   founderRole: "Founder & CEO",
   /** Primary city for local SEO (schema, copy, Google Business Profile NAP). */

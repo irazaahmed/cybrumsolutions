@@ -4,19 +4,29 @@
  */
 
 export const hero = {
-  eyebrow: "AI-Native Company",
-  headline: "AI agents and automation that do the work, not just the demo.",
-  sub: "Cybrum Solutions builds intelligent automation, AI agents, chatbots, and web systems that run real business workflows. Designed, built, and deployed end to end.",
+  eyebrow: "Agentic AI + SEO Company",
+  headline: "AI agents that do the work, and SEO that gets you found.",
+  sub: "Cybrum Solutions builds AI agents and automation that run real business workflows, and runs SEO and Local SEO with AI agents doing the research and audits while a human checks every change. Built, measured, and owned by you.",
   /** Keyword-rich support line under the hero copy: carries the local + service
-   *  search intent (AI automation Karachi / Pakistan) without disturbing the
-   *  brand headline. */
+   *  search intent (AI agents, SEO services, Local SEO in Karachi / Pakistan)
+   *  without disturbing the brand headline. */
   keywordLine:
-    "AI automation, AI agents, and custom chatbots for businesses in Karachi, across Pakistan, and worldwide.",
+    "AI agents, SEO services, and Local SEO for businesses in Karachi, across Pakistan, and worldwide.",
 } as const;
 
 export const trustStrip = {
-  label: "Built with the tools that power modern AI systems",
-  tools: ["Claude API", "LangGraph", "CrewAI", "n8n", "Next.js", "Python"],
+  label: "Built with the tools that power modern AI and search",
+  tools: [
+    "Claude API",
+    "LangGraph",
+    "CrewAI",
+    "n8n",
+    "MCP",
+    "Google Search Console",
+    "Schema.org",
+    "Next.js",
+    "Python",
+  ],
 } as const;
 
 export type Stat = { value: string; label: string };
@@ -59,6 +69,20 @@ export const services: { heading: string; items: Service[] } = {
         "Multi-agent systems and automated pipelines that handle real tasks end to end. Repetitive work, decisions, and processes turned into systems that run on their own. This is what we do best.",
       href: "/services/ai-automation",
       primary: true,
+    },
+    {
+      id: "seo",
+      title: "SEO Services",
+      description:
+        "Technical, on-page, and content SEO, plus GEO and AEO so AI search tools can cite you. AI agents handle research, audits, and briefs; a human approves every change.",
+      href: "/services/seo",
+    },
+    {
+      id: "local-seo",
+      title: "Local SEO",
+      description:
+        "Google Business Profile, location pages, NAP consistency, citations, and review replies, so customers in your city find you in Maps and the local pack.",
+      href: "/services/local-seo",
     },
     {
       id: "chatbots",
@@ -141,7 +165,18 @@ export type ProjectVisualKind =
   | "dashboard"
   | "profile"
   | "blog"
-  | "bank";
+  | "bank"
+  | "serp"
+  | "map";
+
+/** Filter groups on /work. A project can sit in more than one. */
+export type ProjectTag = "AI" | "SEO" | "Web";
+
+export const projectTags: { id: ProjectTag; label: string }[] = [
+  { id: "AI", label: "AI Agents & Automation" },
+  { id: "SEO", label: "SEO & Local SEO" },
+  { id: "Web", label: "Web & Apps" },
+];
 
 export type Project = {
   title: string;
@@ -152,7 +187,12 @@ export type Project = {
   link?: string;
   /** Deployed, browsable URL. */
   live?: string;
+  /** Button text for `live` when "Live Site" does not fit (a chat, a listing). */
+  liveLabel?: string;
   visual: ProjectVisualKind;
+  tags: ProjectTag[];
+  /** Short status note when the project is not public yet, e.g. "Pre-launch". */
+  status?: string;
 };
 
 /**
@@ -163,17 +203,103 @@ export type Project = {
 export const work: { heading: string; intro: string; projects: Project[] } = {
   heading: "What I've Built",
   intro:
-    "Real systems shipped across AI agents, automation, and web, not slide decks. Each one was built end to end and deployed to run.",
+    "Real systems shipped across AI agents, SEO, and web, not slide decks. Each one was built end to end and deployed to run.",
   projects: [
     {
       title: "Translation Management System",
-      category: "Management Platform",
+      category: "AI-Managed Pipeline",
       description:
         "One real-time dashboard running two translation workflows: Quranic translation across 25+ languages with weekly meeting scheduling, and an 8-stage English production pipeline for books, speeches, and articles.",
       stack: ["Next.js", "TypeScript", "Supabase", "Tailwind"],
       link: "https://github.com/irazaahmed/translation-management-system",
       live: "https://tms-dawateislami.vercel.app/",
       visual: "pipeline",
+      tags: ["AI", "Web"],
+    },
+    {
+      title: "Orvessira.net",
+      category: "SEO Tool Site",
+      description:
+        "A tool-led content site built to rank in the US: free planners, calculators, and printables that link to the Orvessira Etsy shop. Shipped with FAQ schema, a clean sitemap, IndexNow pings, and Search Console from day one.",
+      stack: ["Next.js", "Static export", "Tailwind", "Schema.org"],
+      live: "https://orvessira.net/",
+      visual: "serp",
+      tags: ["SEO", "Web"],
+    },
+    {
+      title: "Random Object Generator",
+      category: "SEO Tool Site",
+      description:
+        "myrandomobject.com: a generator with 370 hand-checked objects, each with its own drawing, plus keyword-researched posts for drawing ideas. Planned around keyword clusters and launched with canonicals, schema, and Search Console.",
+      stack: ["Astro", "TypeScript", "Schema.org", "Hostinger"],
+      live: "https://myrandomobject.com/",
+      visual: "graph",
+      tags: ["SEO", "Web"],
+    },
+    {
+      title: "CS WhatsApp Assistant",
+      category: "AI Agent",
+      description:
+        "The Cybrum Solutions WhatsApp assistant: an always-on AI agent that answers inquiries, qualifies leads, and hands off to a human. Its persona lives in a Git repo, and the server picks up every change on its own.",
+      stack: ["OpenClaw", "LLM", "WhatsApp", "VPS"],
+      link: "https://github.com/irazaahmed/cs-whatsapp-bot",
+      live: "https://wa.me/923370292786",
+      liveLabel: "Try on WhatsApp",
+      visual: "chat",
+      tags: ["AI"],
+    },
+    {
+      title: "AskSEO Knowledge System",
+      category: "MCP Knowledge Base",
+      description:
+        "A governed SEO knowledge record served over MCP, so Claude or ChatGPT answer only from approved course material and say so when a topic is not covered. Covers technical, on-page, off-page, and Local SEO.",
+      stack: ["MCP", "Node.js", "Docker", "Embeddings"],
+      link: "https://github.com/irazaahmed/seo-ksor",
+      live: "https://askseo.cybrumsolutions.dev/docs/",
+      liveLabel: "Read the docs",
+      visual: "blog",
+      tags: ["AI", "SEO"],
+    },
+    {
+      title: "Willamette Tree Co",
+      category: "Local SEO Build",
+      description:
+        "A local service site for a tree company in Eugene, Oregon: 6 service pages, 8 service-area pages, 10 local guides, a quote form, and LocalBusiness schema, structured the way local search ranks.",
+      stack: ["Static HTML", "Python build", "LocalBusiness schema"],
+      visual: "map",
+      tags: ["SEO", "Web"],
+      status: "Pre-launch",
+    },
+    {
+      title: "Ramadan Planner App",
+      category: "Offline PWA",
+      description:
+        "An offline-first planner sold on Etsy: prayer times with Sehri and Iftar by city, trackers, a Quran reader with a khatam planner, and an Eid planner. All data stays on the device.",
+      stack: ["Vite", "TypeScript", "PWA", "Cloudflare Pages"],
+      live: "https://www.etsy.com/listing/4611009645/ramadan-planner-app-2027-digital-muslim",
+      liveLabel: "View on Etsy",
+      visual: "dashboard",
+      tags: ["Web"],
+    },
+    {
+      title: "QuickMart Retail & Wholesale Portal",
+      category: "Business Portal",
+      description:
+        "A portal for a store selling retail and wholesale from one shared stock: fast retail entry, bulk purchases and sales on cash or credit, and supplier and customer ledgers that stay exact.",
+      stack: ["Next.js", "TypeScript", "Cloudflare D1"],
+      visual: "store",
+      tags: ["Web"],
+      status: "Prototype",
+    },
+    {
+      title: "SiteVault",
+      category: "Operations App",
+      description:
+        "One vault for running a portfolio of websites: each site and its status, an encrypted credential store, the SEO work done per site (tasks, articles, backlinks), the team, and the money.",
+      stack: ["Next.js", "PostgreSQL", "Drizzle", "Vitest"],
+      visual: "bank",
+      tags: ["SEO", "Web"],
+      status: "Internal tool",
     },
     {
       title: "Personal Professional Portfolio",
@@ -184,6 +310,7 @@ export const work: { heading: string; intro: string; projects: Project[] } = {
       link: "https://github.com/irazaahmed/iraza-portfolio",
       live: "https://www.irazaahmed.me/",
       visual: "profile",
+      tags: ["Web"],
     },
     {
       title: "Lodhi Cooperative Housing Society",
@@ -194,6 +321,7 @@ export const work: { heading: string; intro: string; projects: Project[] } = {
       link: "https://github.com/irazaahmed/builder-costumer-data",
       live: "https://lodhisociety.com/",
       visual: "dashboard",
+      tags: ["Web"],
     },
     {
       title: "Hafeez Communication",
@@ -204,6 +332,7 @@ export const work: { heading: string; intro: string; projects: Project[] } = {
       link: "https://github.com/irazaahmed/hafeez-communication",
       live: "https://hafeez-communication.vercel.app/",
       visual: "store",
+      tags: ["Web"],
     },
     {
       title: "AR Bank Limited Banking Management System",
@@ -214,6 +343,7 @@ export const work: { heading: string; intro: string; projects: Project[] } = {
       link: "https://github.com/irazaahmed/bank-management-system",
       live: "https://ar-bank-management-system.vercel.app/",
       visual: "bank",
+      tags: ["Web"],
     },
     {
       title: "LinkedIn Autonomous Agent",
@@ -224,6 +354,7 @@ export const work: { heading: string; intro: string; projects: Project[] } = {
       link: "https://github.com/irazaahmed/linkedin-autonomous-agent",
       live: "https://raw.githubusercontent.com/irazaahmed/linkedin-autonomous-agent/main/demo/agent_demo.webm",
       visual: "dashboard",
+      tags: ["AI"],
     },
     {
       title: "Physical AI & Humanoid Robotics",
@@ -234,6 +365,7 @@ export const work: { heading: string; intro: string; projects: Project[] } = {
       link: "https://github.com/irazaahmed/physical-ai-humanoid-robotics",
       live: "https://physical-ai-humanoid-robotics-ar.netlify.app/",
       visual: "graph",
+      tags: ["AI"],
     },
     {
       title: "Nike E-Commerce Platform",
@@ -244,6 +376,7 @@ export const work: { heading: string; intro: string; projects: Project[] } = {
       link: "https://github.com/irazaahmed/NextJSQ2-hackathon",
       live: "https://nike-ecommerce-project.vercel.app/",
       visual: "store",
+      tags: ["Web"],
     },
     {
       title: "Saylani Impact Portal",
@@ -254,6 +387,7 @@ export const work: { heading: string; intro: string; projects: Project[] } = {
       link: "https://github.com/irazaahmed/saylami-impact-portal",
       live: "https://impact-portal-saylani.netlify.app/",
       visual: "dashboard",
+      tags: ["Web"],
     },
     {
       title: "InfoNest Blogs",
@@ -264,6 +398,7 @@ export const work: { heading: string; intro: string; projects: Project[] } = {
       link: "https://github.com/irazaahmed/InfoNest-Blogs",
       live: "https://infonest-blogs.vercel.app/",
       visual: "blog",
+      tags: ["Web"],
     },
   ],
 };
@@ -346,12 +481,27 @@ export type FaqItem = { question: string; answer: string };
 export const faq: { heading: string; intro: string; items: FaqItem[] } = {
   heading: "Frequently Asked Questions",
   intro:
-    "Straight answers about AI automation, agents, chatbots, cost, and timelines.",
+    "Straight answers about AI agents, SEO, Local SEO, cost, and timelines.",
   items: [
     {
       question: "What is the difference between an AI agent and a chatbot?",
       answer:
         "A chatbot answers questions in a conversation. An AI agent goes further: it reasons about a goal, uses tools, and completes real tasks like updating systems, sending emails, or processing orders. Most businesses that ask for a chatbot actually need an agent that does the work, not just talks about it.",
+    },
+    {
+      question: "Does Cybrum Solutions offer SEO and Local SEO services in Karachi?",
+      answer:
+        "Yes. Cybrum Solutions offers technical SEO, on-page SEO, content SEO, and Local SEO for businesses in Karachi, across Pakistan, and abroad. Local SEO covers your Google Business Profile, location pages, citations, and reviews, so customers nearby find you in Google Maps and the local pack.",
+    },
+    {
+      question: "How do AI agents help with SEO?",
+      answer:
+        "AI agents do the slow, repeatable parts: grouping keywords by intent, crawling the site for technical issues, drafting content briefs, suggesting internal links, and checking schema. A human reviews every change before it goes live, because an agent that is wrong on a live site costs rankings.",
+    },
+    {
+      question: "Can you guarantee first-page rankings on Google?",
+      answer:
+        "No, and nobody honest can. Google decides rankings. What we commit to is the work and the reporting: fixed technical issues, published pages, and monthly numbers from Google Search Console for impressions, clicks, and indexed pages, so you can see whether it is working.",
     },
     {
       question: "How much does AI automation or an AI agent cost?",
@@ -385,6 +535,52 @@ export const faq: { heading: string; intro: string; items: FaqItem[] } = {
     },
   ],
 };
+
+/**
+ * Homepage "Agentic SEO" section: how AI agents and a human reviewer split the
+ * SEO work. Honest by design: no ranking promises, only the work and the
+ * numbers we report.
+ */
+export const agenticSeo = {
+  eyebrow: "Agentic SEO",
+  heading: "SEO run by AI agents, checked by a human",
+  intro:
+    "Most SEO time goes into research, audits, and repetitive fixes. Our agents do that part fast, and a human approves every change before it touches your site.",
+  steps: [
+    {
+      number: "01",
+      title: "Research agent",
+      description:
+        "Pulls keyword data, groups keywords into clusters by search intent, and checks what already ranks for each one.",
+    },
+    {
+      number: "02",
+      title: "Audit agent",
+      description:
+        "Crawls the site for indexing, speed, Core Web Vitals, broken links, canonicals, and schema problems, and ranks the fixes by impact.",
+    },
+    {
+      number: "03",
+      title: "Content and on-page",
+      description:
+        "Drafts briefs, titles, headings, FAQs, and internal links. Writers and the agent work from the same brief, so every page has one clear job.",
+    },
+    {
+      number: "04",
+      title: "Human review",
+      description:
+        "Nothing goes live without a person checking it. Wrong facts, thin pages, and risky changes stop here.",
+    },
+    {
+      number: "05",
+      title: "Measure",
+      description:
+        "Monthly numbers from Google Search Console: impressions, clicks, and indexed pages. The next round of work follows the data.",
+    },
+  ],
+  promise:
+    "No guaranteed rankings and no cheap backlinks. You get real work, clear reports, and a site you own.",
+} as const;
 
 /**
  * Honest trust signals shown before Contact. No invented clients or numbers;

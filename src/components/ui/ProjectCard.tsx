@@ -29,9 +29,16 @@ export function ProjectCard({ project }: { project: Project }) {
         <ProjectVisual kind={project.visual} />
       </div>
 
-      <span className="w-fit rounded-full border border-accent/30 bg-accent/10 px-3 py-1 text-xs font-medium text-accent-bright">
-        {project.category}
-      </span>
+      <div className="flex flex-wrap items-center gap-2">
+        <span className="w-fit rounded-full border border-accent/30 bg-accent/10 px-3 py-1 text-xs font-medium text-accent-bright">
+          {project.category}
+        </span>
+        {project.status && (
+          <span className="w-fit rounded-full border border-border px-3 py-1 text-xs font-medium text-muted">
+            {project.status}
+          </span>
+        )}
+      </div>
 
       <h3 className="mt-4 text-lg font-semibold tracking-tight">{project.title}</h3>
       <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">
@@ -49,6 +56,7 @@ export function ProjectCard({ project }: { project: Project }) {
         ))}
       </div>
 
+      {(project.live || project.link) && (
       <div className="mt-5 flex gap-2.5">
         {project.live && (
           <a
@@ -58,7 +66,7 @@ export function ProjectCard({ project }: { project: Project }) {
             className="btn-sheen inline-flex h-9 flex-1 items-center justify-center gap-1.5 rounded-full bg-accent px-4 text-xs font-medium text-white transition-all duration-300 hover:bg-accent-bright hover:shadow-[0_0_24px_-6px_var(--color-accent)]"
           >
             <ExternalLink size={13} />
-            Live Site
+            {project.liveLabel ?? "Live Site"}
           </a>
         )}
         {project.link && (
@@ -73,6 +81,7 @@ export function ProjectCard({ project }: { project: Project }) {
           </a>
         )}
       </div>
+      )}
     </GlowCard>
   );
 }

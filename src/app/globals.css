@@ -267,6 +267,24 @@ details.faq-item[open]::details-content {
   animation: bar-grow 2.8s var(--ease-out-soft) infinite;
 }
 
+/* Agentic SEO sketch: "your site" result glows as if it just moved up */
+.serp-rise {
+  animation: serp-rise 3.2s var(--ease-out-soft) infinite;
+}
+@keyframes serp-rise {
+  0% { transform: translateY(160%); opacity: 0.4; }
+  35%, 100% { transform: translateY(0); opacity: 1; }
+}
+
+/* map pin bounce for the Local SEO project visual */
+.pv-pin {
+  animation: pin-drop 2.4s var(--ease-out-soft) infinite;
+}
+@keyframes pin-drop {
+  0% { transform: translateY(-10px); opacity: 0; }
+  30%, 100% { transform: translateY(0); opacity: 1; }
+}
+
 /* node-graph connection lines: marching dashes */
 .pv-dash {
   stroke-dasharray: 5 5;

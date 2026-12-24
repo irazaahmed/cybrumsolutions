@@ -10,9 +10,9 @@ import { JsonLd } from "@/components/JsonLd";
 import { ScrollToTop } from "@/components/visuals/ScrollToTop";
 
 const baseUrl = site.url;
-const title = "Services: AI Automation, Chatbots & Web Development";
+const title = "Services: AI Agents, SEO, Local SEO, Chatbots & Web";
 const description =
-  "What Cybrum Solutions builds: AI automation and agents, custom chatbots and assistants, and modern web development on Next.js. End to end, one partner.";
+  "Cybrum Solutions services: AI agents and automation, SEO and Local SEO run with AI agents and human review, custom chatbots, and web development on Next.js.";
 
 export const metadata: Metadata = {
   title,
@@ -68,12 +68,12 @@ export default function ServicesIndexPage() {
             Services
           </span>
           <h1 className="mt-5 max-w-3xl font-heading text-4xl font-semibold leading-[1.12] tracking-tight sm:text-5xl">
-            AI Automation, Chatbots &{" "}
-            <span className="text-gradient">Web Development</span>
+            AI Agents, SEO &{" "}
+            <span className="text-gradient">Local SEO</span>, plus chatbots and web
           </h1>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
-            Three services, one accountable builder. Every engagement starts with a
-            free AI audit and ends with a system you fully own.
+            Five services, one accountable team. Every engagement starts with a
+            free audit and ends with a system or a site you fully own.
           </p>
         </Reveal>
 
