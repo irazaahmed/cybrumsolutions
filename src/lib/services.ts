@@ -89,7 +89,7 @@ export const servicePages: ServicePage[] = [
   },
   {
     slug: "seo",
-    metaTitle: "SEO Services in Karachi | AI-Powered SEO Agency",
+    metaTitle: "SEO Services in Karachi | AI-Powered SEO",
     metaDescription:
       "SEO services in Karachi and across Pakistan: technical SEO, on-page, content, GEO and AEO. AI agents do the research and audits, a human approves every change.",
     name: "SEO Services",
@@ -155,7 +155,7 @@ export const servicePages: ServicePage[] = [
   },
   {
     slug: "local-seo",
-    metaTitle: "Local SEO Services in Karachi | Google Maps & GBP",
+    metaTitle: "Local SEO Services in Karachi",
     metaDescription:
       "Local SEO services for Karachi businesses: Google Business Profile, location pages, NAP citations, reviews, and local schema, so nearby customers find you first.",
     name: "Local SEO",
